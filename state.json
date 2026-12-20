@@ -584,7 +584,7 @@
   "current": {},
   "scanned": 0,
   "unknown": 0,
-  "cooldown_until": 0,
+  "cooldown_until": 1797803928.352698,
   "completed_at": "2026-12-20T21:28:08+00:00",
   "total": 3772,
   "last_cycle": {
